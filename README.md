@@ -2,19 +2,15 @@
 
 <img align="right" width="25%" src="./field.svg" alt="">
 
-**Full-Stack Software Developer**  
-Applied ML
+**Full-Stack Software Developer · Applied AI**
 
-I build web apps and work on semantic search and retrieval-augmented generation.
+### Backend & product
 
+I build async APIs with Python, FastAPI, and PostgreSQL. I use Redis and server-sent events to show live progress in React and TypeScript interfaces while background jobs run.
 
-### Web development
+### LLM systems
 
-I write React interfaces in TypeScript and build Python APIs with FastAPI and PostgreSQL.
-
-### Search & retrieval
-
-I use Qdrant for vector search and LangGraph to build RAG pipelines.
+I built a course-generation pipeline that drafts modules and lessons in parallel. I also work on document ingestion and RAG, using LangGraph to run multi-step workflows and Qdrant for vector search.
 
 ---
 
