@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="256" viewBox="0 0 960 256" role="img" aria-labelledby="title desc">
+<title id="title">Ivan Miasnikov</title><desc id="desc">Full-Stack Software Developer and Applied AI</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0c1425"/><stop offset="1" stop-color="#101c35"/></linearGradient>
+  <radialGradient id="halo" cx="82%" cy="26%" r="58%"><stop stop-color="#386de8" stop-opacity=".32"/><stop offset="1" stop-color="#386de8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#afc5ff" stroke-opacity=".12"/></pattern>
+  <clipPath id="round"><rect width="960" height="256" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+  <path fill="url(#bg)" d="M0 0h960v256H0z"/><path fill="url(#halo)" d="M0 0h960v256H0z"/>
+  <path fill="url(#grid)" d="M615 0h345v256H615z"/>
+  <g fill="none" stroke="#85a8ff" stroke-width="1.5" opacity=".55"><path d="M685 186h55l34-34h71l34-34h81M704 64h70l27 27h49l25-25h85M774 152v48h90l29-29h67"/><circle cx="685" cy="186" r="4"/><circle cx="704" cy="64" r="4"/><circle cx="774" cy="152" r="6"/><circle cx="845" cy="152" r="4"/><circle cx="850" cy="91" r="5"/></g>
+  <rect x="55" y="46" width="174" height="29" rx="14.5" fill="#17294a" stroke="#3b5f9a"/>
+  <circle cx="71" cy="60.5" r="3.6" fill="#72dfdd"/><text x="83" y="65.5" fill="#bed5ff" font-family="monospace" font-size="13" letter-spacing="1.25">SOFTWARE ENGINEER</text>
+  <text x="53" y="147" fill="#f1f5ff" font-family="system-ui, sans-serif" font-size="66" font-weight="750" letter-spacing="-2">Ivan Miasnikov</text>
+  <text x="56" y="190" fill="#a8c0eb" font-family="system-ui, sans-serif" font-size="24">Full-Stack Developer / Applied AI</text>
+  <path d="M56 217h52" stroke="#72dfdd" stroke-width="3" stroke-linecap="round"/><path d="M116 217h24" stroke="#587be0" stroke-width="3" stroke-linecap="round"/>
+</g><rect x=".5" y=".5" width="959" height="255" rx="23.5" fill="none" stroke="#5579c4" stroke-opacity=".44"/>
+</svg>
