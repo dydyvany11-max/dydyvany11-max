@@ -1,16 +1,14 @@
-## Hi there 👋
+# Ivan Miasnikov
 
-<!--
-**dydyvany11-max/dydyvany11-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Software Developer | Applied AI**
 
-Here are some ideas to get you started:
+I build Python backends, React interfaces, and LLM-powered features. My work includes FastAPI services, asynchronous processing, agent workflows, and retrieval-augmented generation (RAG).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+
+- **Backend:** Python, FastAPI, asyncio, SQLAlchemy, PostgreSQL
+- **Frontend:** React, TypeScript
+- **Applied AI:** LangGraph, LangChain, Qdrant, embeddings, vector search
+- **Infrastructure & testing:** Docker, Redis, RabbitMQ, S3/MinIO, pytest, GitHub Actions
+
+[LinkedIn](https://www.linkedin.com/in/ivan-miasnikov-390a68428/)
