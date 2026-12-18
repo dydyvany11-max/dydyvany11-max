@@ -1,19 +1,12 @@
-<p align="center">
-  <img src="./profile-banner.svg" alt="Ivan Miasnikov — Full-Stack Developer / Applied AI" width="100%" />
-</p>
+# Ivan Miasnikov
 
-<p align="center"><a href="https://www.linkedin.com/in/ivan-miasnikov-390a68428/"><strong>LinkedIn ↗</strong></a></p>
+**Full-Stack Software Developer / Applied ML**
 
-### What I build
+I work on Python APIs, React apps, and LLM features for document search and multi-step workflows.
 
-I build Python backends, React interfaces, and AI features that fit into real workflows. My work spans FastAPI services, asynchronous processing, LLM agents, and retrieval-augmented generation (RAG).
+- **Backend:** Python, FastAPI, asyncio, SQLAlchemy, PostgreSQL
+- **Frontend:** React, TypeScript
+- **ML:** RAG, embeddings, Qdrant, LangGraph, LangChain
+- **Infrastructure:** Redis, RabbitMQ, Docker, S3/MinIO, GitHub Actions
 
-### Tech stack
-
-| Area | Tools |
-| :-- | :-- |
-| **Backend** | Python · FastAPI · asyncio · SQLAlchemy · PostgreSQL |
-| **Frontend** | React · TypeScript |
-| **Applied AI** | LangGraph · LangChain · Qdrant · embeddings · vector search |
-| **Infrastructure** | Docker · Redis · RabbitMQ · S3 / MinIO |
-| **Testing & CI** | pytest · GitHub Actions |
+[LinkedIn](https://www.linkedin.com/in/ivan-miasnikov-390a68428/)
